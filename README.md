@@ -23,10 +23,11 @@ Backend engineer. I fix and extend web apps: Stripe, APIs, PostgreSQL.
 Send me the stack, the expected behavior, and what is going wrong. I reply with the likely cause and a scoped fix, then document what changed and how I tested it.
 
 ## Products
-| Product | What it is | Stack |
-|---|---|---|
-| [LedgerBase](https://ledgerbase.cc) | SEC EDGAR/XBRL fundamentals API | Kotlin, Spring Boot, PostgreSQL |
-| [FactStream](https://factstream.io) | Paid financial data API with Stripe billing | FastAPI, PostgreSQL, React |
+| Product | What it is | Stack | Status |
+|---|---|---|---|
+| [LedgerBase](https://ledgerbase.cc) | SEC EDGAR/XBRL fundamentals API | Kotlin, Spring Boot, PostgreSQL | Maintained |
+| [FactStream](https://factstream.io) | Paid financial data API with Stripe billing | FastAPI, PostgreSQL, React | Retired |
+| [crm-platform](https://github.com/tinhnt-ae/crm-platform) | Demo of a customer support agent, invoice extraction and developer workflow using Claude | Kotlin | In development |
 
 More work and case studies: [tinhnt.viesol.stream](https://tinhnt.viesol.stream)
 
