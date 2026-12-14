@@ -1,0 +1,32 @@
+name: Profile Charts
+
+on:
+  schedule:
+    # Daily at 03:17 UTC (offset from the GitLab activity job at 09:00 UTC)
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-charts
+  cancel-in-progress: false
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Render profile cards
+        uses: seijikohara/profile-cards-action@b1c522a0cd5e3093d01a94c8a6c551cb59aeb323 # v1.17.17
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: tinhnt-ae
+          cards: overview,languages,momentum
+          themes: dark
+          output-dir: assets
+          commit: true

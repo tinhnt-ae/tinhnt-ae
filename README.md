@@ -24,4 +24,12 @@ Send me the stack, the expected behavior, and what is going wrong. I reply with 
 | [LedgerBase](https://ledgerbase.cc) | SEC EDGAR/XBRL fundamentals API | Kotlin, Spring Boot, PostgreSQL |
 | [FactStream](https://factstream.io) | Paid financial data API with Stripe billing | FastAPI, PostgreSQL, React |
 
+## GitHub Overview
+<img alt="GitHub stats overview" src="./assets/overview.dark.svg" width="100%" />
+
+<img alt="Top languages" src="./assets/languages.dark.svg" width="100%" />
+
+## Contribution Activity
+<img alt="Contribution activity over time" src="./assets/momentum.dark.svg" width="100%" />
+
 [![Hire me on Upwork](https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c42138474928eb71)
