@@ -1,6 +1,6 @@
 <img alt="Tinh Nguyen, backend engineer: Stripe, APIs, PostgreSQL, AI Integration." src="./assets/header.svg" width="100%" />
 
-## Backend engineer. I fix and extend web apps: Stripe, APIs, PostgreSQL, AI Integration.
+#### Backend engineer. I fix and extend web apps: Stripe, APIs, PostgreSQL, AI Integration.
 
 [![Hire me on Upwork](https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c42138474928eb71)
 [![Portfolio](https://img.shields.io/badge/Portfolio-2f81f7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tinhnt.viesol.stream)
@@ -13,7 +13,7 @@
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-## Still learning
+#### Still learning
 
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-new-8957e5?style=flat-square)
 ![Harness](https://img.shields.io/badge/Harness-new-8957e5?style=flat-square)
