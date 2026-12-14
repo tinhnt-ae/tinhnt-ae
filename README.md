@@ -3,6 +3,7 @@
 Backend engineer. I fix and extend web apps: Stripe, APIs, PostgreSQL.
 
 [![Hire me on Upwork](https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01c42138474928eb71)
+[![Portfolio](https://img.shields.io/badge/Portfolio-tinhnt.viesol.stream-2f81f7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tinhnt.viesol.stream)
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
@@ -26,6 +27,8 @@ Send me the stack, the expected behavior, and what is going wrong. I reply with 
 |---|---|---|
 | [LedgerBase](https://ledgerbase.cc) | SEC EDGAR/XBRL fundamentals API | Kotlin, Spring Boot, PostgreSQL |
 | [FactStream](https://factstream.io) | Paid financial data API with Stripe billing | FastAPI, PostgreSQL, React |
+
+More work and case studies: [tinhnt.viesol.stream](https://tinhnt.viesol.stream)
 
 ## GitHub Overview
 <img alt="GitHub stats overview" src="./assets/overview.dark.svg" width="100%" />
